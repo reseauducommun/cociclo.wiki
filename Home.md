@@ -27,6 +27,7 @@ To do
 
 Images
 ------
+![resistor values and connections](https://github.com/alx-1/cociclo/blob/master/cociclo_placeCommune/hardware/cociclo_plaeCommune_composantes.png)
 
 [image showing wifi module mounted on PCB]
 
