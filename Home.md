@@ -31,9 +31,7 @@ Images
 
 ![DHT11 equivalent to DHT22](https://github.com/alx-1/cociclo/blob/master/cociclo_placeCommune/hardware/DHT11.png)
 
-![connexions du MQ7](https://github.com/alx-1/cociclo/blob/master/cociclo_placeCommune/hardware/sainsmart_MQ7.png)
-
-[image showing wifi module mounted on PCB]
+![connexions du MQ7](https://github.com/alx-1/cociclo/blob/master/cociclo_placeCommune/hardware/sainsmart_MQ7.jpg)
 
 
 
