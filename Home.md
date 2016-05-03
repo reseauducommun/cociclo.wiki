@@ -10,6 +10,10 @@ Components
 * DHT11 or DHT22 Temperature and humidity sensor
 * PCB (see schematics)
 
+Soldering instructions
+-----
+[How to put it all together](https://github.com/alx-1/cociclo/blob/master/cociclo_placeCommune/hardware/cociclo_howto_p.pdf)
+
 Usage
 -----
 
