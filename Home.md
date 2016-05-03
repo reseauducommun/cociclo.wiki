@@ -14,6 +14,11 @@ Soldering instructions
 -----
 [How to put it all together](https://github.com/alx-1/cociclo/blob/master/cociclo_placeCommune/hardware/cociclo_howto_p.pdf)
 
+WiFI configuration
+-----
+[The instructions for configuring the wifi ESP8266 chip the cocíclo runs on]
+(https://github.com/alx-1/cociclo/blob/master/cociclo_placeCommune/software/cociclo_point_acces_p.pdf)
+
 Usage
 -----
 
