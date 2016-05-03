@@ -4,10 +4,10 @@ Cociclo wiki
 Components
 ----------
 
-* Huzzah
+* Huzzah / Wemos
 * Micro USB board
-* Q7 CO sensor
-* Temperature and humidity sensor
+* MQ7 carbon monoxyde (CO) sensor
+* DHT11 or DHT22 Temperature and humidity sensor
 * PCB (see schematics)
 
 Usage
@@ -18,7 +18,10 @@ Can be used in a fixed place to gather data that will fluctuate through time, an
 Ideas
 -----
 
-* The device sends in data about CO concentration in the air, temperature and relative humidity. It would be interesting to correlate these data together and come up with a better "air quality" assessment
+* The device sends in data about CO concentration in the air, temperature and relative humidity. The data is sent to a mysql database and ready to be interpreted for visualisations. At the moment, we are using D3.js for graphs and the project welcomes ideas froms collaborators on how to maintain and enhance the link between our perceived environments and its representation, especially those that builds on a community of 
+users.
+
+More work needs focus on correlating the data and come up with a better "air quality" assessment.
 
 To do
 -----
