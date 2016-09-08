@@ -17,7 +17,10 @@ Soldering instructions
 WiFI configuration
 -----
 [The instructions for configuring the wifi ESP8266 chip the cocíclo runs on]
+French version : 
 (https://github.com/alx-1/cociclo/blob/master/cociclo_placeCommune/software/cociclo_point_acces_p.pdf)
+English version : 
+(https://github.com/reseauducommun/cociclo/blob/master/cociclo_transpiksel_eastern_bloc/cociclo_point_acces_EN.pdf)
 
 Usage
 -----
