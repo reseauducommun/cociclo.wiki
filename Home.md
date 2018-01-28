@@ -4,10 +4,12 @@ Cociclo wiki
 Components
 ----------
 
-* Huzzah / Wemos
+* Wemos D1 mini
+* Plantower PMS3003 particle sensor
 * Micro USB board
 * MQ7 carbon monoxyde (CO) sensor
 * DHT11 or DHT22 Temperature and humidity sensor
+* Dotstar (SK9822 RGB LED)
 * PCB (see schematics)
 
 Soldering instructions
@@ -30,8 +32,7 @@ Can be used in a fixed place to gather data that will fluctuate through time, an
 Ideas
 -----
 
-* The device sends in data about CO concentration in the air, temperature and relative humidity. The data is sent to a mysql database and ready to be interpreted for visualisations. At the moment, we are using D3.js for graphs and the project welcomes ideas froms collaborators on how to maintain and enhance the link between our perceived environments and its representation, especially those that builds on a community of 
-users.
+* The device sends in data about Particle and CO concentrations in the air, temperature and relative humidity. The data is sent to a mysql database and ready to be interpreted for visualisations. At the moment, we are using D3.js for graphs and the project welcomes ideas from collaborators on how to maintain and enhance the link between our perceived environments and its representation, especially those that builds on a community of users.
 
 More work needs focus on correlating the data and come up with a better "air quality" assessment.
 
