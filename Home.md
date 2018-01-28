@@ -13,7 +13,7 @@ Components
 
 Soldering instructions
 -----
-[How to put it all together](https://github.com/alx-1/cociclo/blob/master/cociclo_placeCommune/hardware/cociclo_howto_p.pdf)
+[How to put it all together](still to come)
 
 WiFI configuration
 -----
@@ -42,7 +42,9 @@ To do
 
 Images
 ------
-![Board] (to come)
+![Board] (https://github.com/reseauducommun/cociclo/blob/master/cociclo_03/images/cociclo_0_3.jpg)
+
+![BRD] (https://github.com/reseauducommun/cociclo/blob/master/cociclo_03/images/eagle_board_capture.png)
 
 ![DHT11 equivalent to DHT22](https://github.com/alx-1/cociclo/blob/master/cociclo_placeCommune/hardware/DHT11.png)
 
