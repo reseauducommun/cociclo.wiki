@@ -42,9 +42,9 @@ To do
 
 Images
 ------
-![Board] (https://github.com/reseauducommun/cociclo/blob/master/cociclo_03/images/cociclo_0_3.jpg)
+![Board](https://github.com/reseauducommun/cociclo/blob/master/cociclo_03/images/cociclo_0_3.jpg)
 
-![BRD] (https://github.com/reseauducommun/cociclo/blob/master/cociclo_03/images/eagle_board_capture.png)
+![BRD](https://github.com/reseauducommun/cociclo/blob/master/cociclo_03/images/eagle_board_capture.png)
 
 ![DHT11 equivalent to DHT22](https://github.com/alx-1/cociclo/blob/master/cociclo_placeCommune/hardware/DHT11.png)
 
