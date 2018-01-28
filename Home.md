@@ -42,7 +42,7 @@ To do
 
 Images
 ------
-![resistor values and connections](https://github.com/alx-1/cociclo/blob/master/cociclo_placeCommune/hardware/cociclo_plaeCommune_composantes.png)
+![Board] (to come)
 
 ![DHT11 equivalent to DHT22](https://github.com/alx-1/cociclo/blob/master/cociclo_placeCommune/hardware/DHT11.png)
 
