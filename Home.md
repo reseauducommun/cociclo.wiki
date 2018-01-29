@@ -14,6 +14,7 @@ Components
 Reference 
 -----
 * Code for the PMS 3003(https://www.dfrobot.com/wiki/index.php/PM2.5_laser_dust_sensor_SKU:SEN0177)
+(thank you authors：Zuyang @ HUST)
 * PMS 3003 Datasheet(https://airu.coe.utah.edu/wp-content/uploads/sites/62/2017/01/PMS3003-PM-Sensor.pdf)
 *** pinouts were reversed on the cable that comes with some units, and the laser lifetime is 5000 hrs ! *** Thank you(https://www.youtube.com/watch?v=WK1QmZmqabY&t=601s)
 * Calibration(https://airu.coe.utah.edu/sensors/)
