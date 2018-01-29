@@ -21,7 +21,7 @@ Reference
 
 Soldering instructions
 -----
-* Connections to the PMS3003...the board makes it easier ()
+* Connections to the PMS3003...the board makes it easier (https://github.com/reseauducommun/cociclo/blob/master/cociclo_03/hardware/PMS3003_connections.png)
 *[How to put it all together](still to come)
 
 WiFI configuration
