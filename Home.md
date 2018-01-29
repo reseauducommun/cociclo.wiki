@@ -21,7 +21,8 @@ Reference
 
 Soldering instructions
 -----
-[How to put it all together](still to come)
+* Connections to the PMS3003...the board makes it easier ()
+*[How to put it all together](still to come)
 
 WiFI configuration
 -----
