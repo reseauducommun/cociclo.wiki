@@ -7,8 +7,8 @@ Components
 * Wemos D1 mini
 * Plantower PMS3003 particle sensor
 * MQ7 carbon monoxyde (CO) sensor
-* Electret Microphone Amplifier - MAX4466 with Adjustable Gain
-* Electret Microphone - 20Hz-20KHz Omnidirectional
+* Electret Microphone Amplifier - MAX4466 with Adjustable Gain(https://cdn-shop.adafruit.com/datasheets/MAX4465-MAX4469.pdf)
+* Electret Microphone - 20Hz-20KHz Omnidirectional(https://cdn-shop.adafruit.com/datasheets/CMA-4544PF-W.pdf)
 * DHT11 or DHT22 Temperature and humidity sensor
 * Dotstar (SK9822 RGB LED)
 * PCB (see schematics)
@@ -20,6 +20,7 @@ Reference
 * PMS 3003 Datasheet(https://airu.coe.utah.edu/wp-content/uploads/sites/62/2017/01/PMS3003-PM-Sensor.pdf)
 *** pinouts were reversed on the cable that comes with some units, and the laser lifetime is 5000 hrs ! *** Thank you(https://www.youtube.com/watch?v=WK1QmZmqabY&t=601s)
 * Calibration(https://airu.coe.utah.edu/sensors/)
+
 
 Soldering instructions
 -----
