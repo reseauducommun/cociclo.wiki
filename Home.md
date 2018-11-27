@@ -7,7 +7,7 @@ Components
 * Wemos D1 mini
 * Plantower PMS3003 particle sensor
 * MQ7 carbon monoxyde (CO) sensor
-* 
+* Electret Microphone Amplifier - MAX4466 with Adjustable Gain
 * Electret Microphone - 20Hz-20KHz Omnidirectional
 * DHT11 or DHT22 Temperature and humidity sensor
 * Dotstar (SK9822 RGB LED)
