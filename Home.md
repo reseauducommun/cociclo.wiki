@@ -66,4 +66,26 @@ Images
 
 Software
 --------
+
+IDE 
+
+Arduino 1.8.8
+
+Libraries 
+
+ESP8266 1.0.0
+ESP8266WebServer 1.0.0
+ESP8266WiFi 1.0.0
+ESP8266HTTPClient 1.0.0
+DNSServer 1.1.0
+WiFiManager 0.12.0
+ArduinoJson 5.1.1
+DHT_sensor_library 1.3.4
+SoftwareSerial 1.0
+Adafruit_DotStar 1.0.4 
+SPI 1.0 
+Adafruit_Sensor 1.0.2 
+
+Note : Use WiFiManager version 0.12.0, latest version as of writing, 0.14.0 doesn't compile.
+
 CAD software to read/edit schematics: [Eagle](http://www.cadsoftusa.com/download-eagle/) (freeware version)
